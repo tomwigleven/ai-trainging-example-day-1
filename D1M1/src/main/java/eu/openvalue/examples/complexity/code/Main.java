@@ -1,4 +1,4 @@
-package eu.openvalue;
+package eu.openvalue.examples.complexity.code;
 
 public class Main {
     public static void main(String[] args) {

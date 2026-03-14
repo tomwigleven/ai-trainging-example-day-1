@@ -1,5 +1,6 @@
-package eu.openvalue.solved;
+package eu.openvalue.examples.cleancode.solved;
 
+import eu.openvalue.examples.cleancode.solved.OrderItem;
 import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.*;

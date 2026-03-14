@@ -1,4 +1,4 @@
-package eu.openvalue.examples;
+package eu.openvalue.examples.cleancode.code;
 
 public class OrderItem {
 

@@ -1,4 +1,4 @@
-package eu.openvalue.solutions;
+package eu.openvalue.examples.cleancode.solutions;
 
 import java.util.List;
 import java.util.Optional;
